@@ -3,7 +3,7 @@
 
 Introduction : Today, I delved into the intricate world of incident management, a critical aspect of IT service management that ensures the swift resolution of disruptions and the maintenance of service quality. Incident management is not just about fixing issues; it’s about restoring normal service operation as quickly as possible to minimize the impact on business operations.
 
-Key Concepts:
+### Key Concepts:
 
 ## Incident Identification and Logging:
  The first step in incident management is identifying and logging incidents. This involves recognizing disruptions or potential disruptions in service and recording them in an incident management system. Effective logging includes detailed information about the incident, such as the time of occurrence, affected services, and initial symptoms.
